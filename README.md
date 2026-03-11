@@ -26,5 +26,5 @@ The dataset was split using an 80/20 ratio for training and testing. The model a
 
 ## Implementation Steps
 1. Data normalization using `StandardScaler`.
-2. Tensor conversion and GPU acceleration (CUDA).
+2. Tensor conversion and GPU acceleration.
 3. Training loop with accuracy and loss monitoring across 100 epochs.
